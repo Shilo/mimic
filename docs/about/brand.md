@@ -65,7 +65,7 @@ For a square link, save `mimic.svg` from the icons table in the same folder.
 - Use a plain background with enough contrast. Use the inverted icon on Mimic Mint, and the icon alone if the name would be too small.
 - Don't use the artwork as your own mark or suggest that Mimic Multiplayer endorses or sponsors your project.
 
-For questions about the artwork, [open an issue](https://github.com/Shilo/mimic/issues/new).
+Mimic Multiplayer uses the [MIT license](https://github.com/Shilo/mimic/blob/main/LICENSE). For questions about the artwork, [open an issue](https://github.com/Shilo/mimic/issues/new).
 
 ---
 
