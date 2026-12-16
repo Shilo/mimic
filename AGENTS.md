@@ -1,6 +1,6 @@
 Project: Mimic Multiplayer
 
-Description: Clone-and-play multiplayer for Godot. A lightweight Godot 4 addon that makes your scenes network-aware with a drop-in MimicSync node and high-level nodes for connection and gameplay.
+Description: Clone-and-play multiplayer for Godot. Drop in a MimicSync node and make your scenes network-aware, with high-level nodes for connection and gameplay.
 
 Technical description: Mimic Multiplayer is a Godot 4 addon for making Godot's high-level multiplayer API easier to author. The long-term product direction is to reduce the usual MultiplayerSpawner, MultiplayerSynchronizer, SceneReplicationConfig, fixed spawn path, spawn configuration, and manual property-selection workflow into a smaller authoring model centered on one visible network component per entity plus one stable Mimic backend.
 

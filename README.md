@@ -7,7 +7,7 @@
   </a>
 </h1>
 
-**Clone-and-play multiplayer for Godot.** A lightweight Godot 4 addon that makes your scenes network-aware with a drop-in MimicSync node and high-level nodes for connection and gameplay.
+**Clone-and-play multiplayer for Godot.** Drop in a MimicSync node and make your scenes network-aware, with high-level nodes for connection and gameplay.
 
 **[Documentation](https://shilo.github.io/mimic/)** · [Play showcase](https://shilo.github.io/mimic/play/) · [Brand assets](docs/brand.md)
 
