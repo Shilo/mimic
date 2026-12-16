@@ -7,6 +7,8 @@
 
 **Clone-and-play multiplayer for Godot.** Drop in a MimicSync node and make your scenes network-aware, with high-level nodes for connection and gameplay.
 
+[Documentation](https://shilo.github.io/mimic/) · [Play showcase](https://shilo.github.io/mimic/play/) · [Brand assets](docs/about/brand.md)
+
 Mimic Multiplayer is currently a small connection and configuration addon for Godot 4. It manages a `Mimic` autoload, exposes typed Project Settings, starts ENet and WebSocket peers, reserves `MimicConnector` for connection UI, and provides `MimicSync` for scene-level authoring.
 
 This project is intentionally smaller than full networking frameworks. Mimic is for developers who want a lightweight helper around Godot's built-in high-level multiplayer API, not a prediction, rollback, interpolation, lag compensation, relay, or full gameplay framework.

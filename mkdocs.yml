@@ -10,6 +10,7 @@ watch:
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
   logo: brand/icon/mimic_invert.svg
   favicon: brand/icon/mimic.png

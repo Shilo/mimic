@@ -44,6 +44,8 @@ brand/icon/mimic.svg: Primary two-color product icon used when documentation ref
 brand/icon/mimic_invert.svg: Inverted primary product icon for Mimic Mint surfaces such as documentation chrome.
 brand/logo/: Product wordmark and lockup assets. Plain `mimic` files are the primary network-shaped logo; `_m` files are secondary M-shaped logo variants.
 brand/logo/mimic_m_multiplayer.svg: Preferred full Mimic Multiplayer logo for README and documentation surfaces.
+brand/social/: Social preview master (`og.svg`) and its PNG export used by the website and GitHub.
+overrides/main.html: MkDocs Material override that adds the link preview metadata to every page.
 mkdocs.yml: MkDocs Material configuration for the documentation site, navigation, API generation, and styling.
 requirements-docs.txt: Python requirements for building the documentation site.
 AGENTS.md: Agent-facing project guidance.
@@ -51,7 +53,7 @@ CLAUDE.md: Claude-facing project guidance, kept aligned with AGENTS.md.
 README.md: User-facing developer guide for installing, configuring, and using Mimic.
 docs/: User-facing documentation source for the MkDocs site.
 docs/index.md: Documentation landing page using the preferred Mimic Multiplayer logo.
-docs/about/brand.md: Brand asset, naming, color, and typography guidance.
+docs/about/brand.md: Public brand assets page with downloads, colors, usage, and artwork maintenance.
 docs/styles/brand.css: Custom documentation site theme styles.
 addons/: Godot addon root.
 addons/gut/: Vendored GUT test framework used only for regression tests.

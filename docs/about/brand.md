@@ -1,104 +1,93 @@
-# Brand
+# Mimic Multiplayer brand assets
 
-<div class="mimic-icon-preview">
-  <picture>
-    <source srcset="../../brand/icon/mimic.svg" type="image/svg+xml">
-    <img src="../../brand/icon/mimic.png" alt="Mimic network-shaped product icon" width="160">
-  </picture>
-  <picture>
-    <source srcset="../../brand/icon/mimic_m.svg" type="image/svg+xml">
-    <img src="../../brand/icon/mimic_m.png" alt="Mimic M-shaped product icon" width="160">
-  </picture>
-</div>
+Use these files to link to Mimic Multiplayer, feature it in a project, or write about it.
 
-Mimic Multiplayer's mascot is **Mimo**, a small shapeshifting character that can morph between playful logo shapes. Mimo gives the project a friendlier face for a topic that often feels intimidating: multiplayer.
+## Logos
 
-The mascot idea matches the product idea. Mimic helps a Godot scene adapt into a network-aware scene while staying close to Godot's built-in multiplayer tools.
+All logos have transparent backgrounds and work on light and dark pages. Choose the full logo when the name Mimic needs context.
 
-## Mimo Shapes
+| Preview | Best for | Download |
+| --- | --- | --- |
+| <img src="../../brand/logo/mimic_m_multiplayer.svg" alt="Mimic Multiplayer full logo" width="200"> | README headers, project pages and cards | [SVG](https://shilo.github.io/mimic/brand/logo/mimic_m_multiplayer.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_m_multiplayer.png) |
+| <img src="../../brand/logo/mimic_multiplayer.svg" alt="Mimic Multiplayer logo with the network-shaped mascot" width="200"> | Wide banners | [SVG](https://shilo.github.io/mimic/brand/logo/mimic_multiplayer.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_multiplayer.png) |
+| <img src="../../brand/logo/mimic_m.svg" alt="Mimic short logo" width="180"> | Navigation bars, footers and lists of tools | [SVG](https://shilo.github.io/mimic/brand/logo/mimic_m.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_m.png)<br>Flat lettering [SVG](https://shilo.github.io/mimic/brand/logo/mimic_m_flat.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_m_flat.png) |
+| <img src="../../brand/logo/mimic.svg" alt="Mimic short logo with the network-shaped mascot" width="180"> | The short name beside the network-shaped mascot | [SVG](https://shilo.github.io/mimic/brand/logo/mimic.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic.png)<br>Flat lettering [SVG](https://shilo.github.io/mimic/brand/logo/mimic_flat.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_flat.png) |
 
-Mimo currently appears in two concept shapes:
+## Icons
 
-- **Network Mimo** looks like a soft connection graph. This version hints at peers, synchronization, replication, and network links.
-- **M-shaped Mimo** turns the mascot into the first letter of Mimic. This version is the secondary shape for compact lockups and places where the mascot should merge into the wordmark.
+The icons show **Mimo**, the shapeshifting mascot. They have transparent backgrounds.
 
-Both shapes use the same simple face, rounded body, mint fill, and dark outline so Mimo stays recognizable across sizes.
+| Preview | Best for | Download |
+| --- | --- | --- |
+| <img src="../../brand/icon/mimic.svg" alt="Mimic network-shaped icon" width="72"> | Avatars, launchers and square links | [SVG](https://shilo.github.io/mimic/brand/icon/mimic.svg) · [PNG 700 px](https://shilo.github.io/mimic/brand/icon/mimic.png) |
+| <img src="../../brand/icon/mimic_invert.svg" alt="Mimic inverted icon" width="72"> | Mimic Mint backgrounds | [SVG](https://shilo.github.io/mimic/brand/icon/mimic_invert.svg) · [PNG 700 px](https://shilo.github.io/mimic/brand/icon/mimic_invert.png) |
+| <img src="../../brand/icon/mimic_m.svg" alt="Mimic M-shaped icon" width="72"> | Places where the icon stands in for the letter M | [SVG](https://shilo.github.io/mimic/brand/icon/mimic_m.svg) · [PNG 700 px](https://shilo.github.io/mimic/brand/icon/mimic_m.png) |
 
-## Assets
+## Social preview
 
-Brand assets live in two folders:
+The website and the GitHub repository share this 1280 × 640 image. [Download PNG](https://shilo.github.io/mimic/brand/social/og.png).
 
-- `brand/icon/` for product icon assets.
-- `brand/logo/` for full wordmark and lockup assets.
-
-| Asset | Use |
-| --- | --- |
-| `icon/mimic.svg` | Scalable primary product icon |
-| `icon/mimic_invert.svg` | Scalable primary product icon for Mimic Mint surfaces |
-| `icon/mimic_m.svg` | Scalable secondary M-shaped product icon |
-| `icon/mimic.png` | SVG-derived primary icon PNG |
-| `icon/mimic_invert.png` | SVG-derived primary icon PNG for Mimic Mint surfaces |
-| `icon/mimic_m.png` | SVG-derived secondary M-shaped icon PNG |
-| `logo/mimic_m_multiplayer.svg` | Preferred full Mimic Multiplayer logo |
-| `logo/mimic.svg` | Primary network-shaped wordmark |
-| `logo/mimic_flat.svg` | Restrained primary network-shaped fallback wordmark |
-| `logo/mimic_multiplayer.svg` | Large network-shaped full-name lockup |
-| `logo/mimic_m.svg` | M-shaped wordmark |
-| `logo/mimic_m_flat.svg` | Restrained secondary M-shaped fallback wordmark |
-
-Each icon and logo SVG has a matching `.png` export in the same folder for tools that do not read SVG reliably.
-
-Plain `mimic` filenames use the primary network-shaped mark. `_m` filenames use the secondary M-shaped mark.
-
-Use `logo/mimic_m_multiplayer.svg` for full-logo surfaces like the README and documentation landing page. Use `icon/mimic.svg` for smaller mascot references so users see the original network-shaped Mimo alongside the M-shaped full logo.
-
-For documentation chrome on a Mimic Mint background, use `icon/mimic_invert.svg`. It keeps the same silhouette and border geometry but inverts the treatment to a Midnight Ink body with a Mimic Mint border and face details, so the icon has strong contrast without adding a badge or a separate background shape.
-
-The icon SVG files use a `512x512` viewBox, no fixed display size, and only Mimic Mint plus Midnight Ink. The normal icon files use Mimic Mint fill plus Midnight Ink outline and face details; the `invert` icon uses the same two colors with Midnight Ink as the body and Mimic Mint as the border and face. Both icon shapes share the same face proportions so Mimo remains recognizable while each body shape positions the face on its own visual center. The normal body outline uses a `12` unit ink width in the SVG viewBox, and the smile uses a `24` unit stroke so it reads at exactly double the outline weight.
-
-The logo SVGs use outlined Fredoka wordmark shapes, so they do not depend on local font installation. Network-shaped logos keep the full `MIMIC` word. M-shaped logos replace the first `M`, so the visible wordmark text is `IMIC`.
-
-The primary universal transparent wordmark style uses Mimic Mint fill with a modest Midnight Ink stroke behind the Fredoka paths. The stroke is sized to render at about `4px` when the SVG is exported at `700px` wide, using `paint-order: stroke fill` so the stroke supports the letters without eating into them. Restrained fallback wordmarks use flat Mimic Slate text with no stroke.
-
-Full-name logo variants add `MULTIPLAYER` below the primary wordmark. The subtitle is width-matched to the primary text line: the full `MIMIC` word for network-shaped logos and the icon-plus-`IMIC` lockup for M-shaped logos. The `MULTIPLAYER` subtitle stays flat Mimic Slate by default so it remains secondary and does not add visual noise at smaller sizes.
-
-## Names
-
-| Name | Meaning |
-| --- | --- |
-| Mimic Multiplayer | The full product name |
-| Mimic | The short name |
-| Mimo | The mascot |
-
-Mimo is referred to by name because the mascot is a character, not just a generic icon.
+<img src="../../brand/social/og.png" alt="The Mimic Multiplayer logo above the line Clone-and-play multiplayer for Godot" width="640">
 
 ## Colors
 
-Mimic's primary colors come directly from Mimo:
-
-| Token | Value | Use |
+| Name | Hex | Use |
 | --- | --- | --- |
-| Mimic Mint | `#65E6B8` | Mimo fill, primary buttons, links, active states, focus accents |
-| Midnight Ink | `#10212B` | Mimo outline, face, headers, dark navigation, body text on light pages |
-| Muted Text | `#49616B` | Secondary copy and quieter UI text |
-| Mimic Slate | `#537D78` | Restrained universal logo text and large `MULTIPLAYER` subtitles |
-| Soft Mint | `#E9FFF7` | Gentle callouts and highlights |
+| Mimic Mint | `#65E6B8` | Mimo, lettering, buttons, links and active states |
+| Midnight Ink | `#10212B` | Outlines, face, headers and text on light pages |
+| Muted Text | `#49616B` | Secondary text |
+| Mimic Slate | `#537D78` | Flat lettering and the MULTIPLAYER line |
+| Soft Mint | `#E9FFF7` | Callouts, highlights and the social preview background |
 
-Mint is best as an accent, not as small text on white. Midnight Ink keeps the site readable and gives the cute mascot enough weight to feel like a developer tool.
+## Link to Mimic Multiplayer
 
-## Readability
+Save the full logo in your site's `/brand/` folder.
 
-Mimic documentation should follow WCAG AA contrast as the baseline:
+```html
+<a href="https://shilo.github.io/mimic/">
+  <img src="/brand/mimic_m_multiplayer.svg" alt="Mimic Multiplayer" width="224" height="110">
+</a>
+```
 
-- Normal text should be at least `4.5:1` against its background.
-- Large text, icons, and UI boundaries should be at least `3:1`.
-- Mint can carry buttons, highlights, and active states, but small text should use Midnight Ink on light surfaces or near-white text on dark surfaces.
+For a square link, save `mimic.svg` from the icons table in the same folder.
 
-## Typography
+```html
+<a href="https://shilo.github.io/mimic/">
+  <img src="/brand/mimic.svg" alt="Mimic Multiplayer" width="48" height="48">
+</a>
+```
 
-Mimic uses rounded type to echo Mimo's soft shape:
+## Usage guidelines
 
-- **Fredoka** for the product wordmark and major headings.
-- **Nunito Sans** for documentation, navigation, code-adjacent UI, and longer reading.
+- Write **Mimic Multiplayer** for the full name and **Mimic** for the short name. The mascot is **Mimo**.
+- Leave at least the width of one of Mimo's eyes clear around the artwork.
+- Keep the proportions and colors intact. Don't stretch, rotate, recolor or add effects to the artwork.
+- Use a plain background with enough contrast. Use the inverted icon on Mimic Mint, and the icon alone if the name would be too small.
+- Don't use the artwork as your own mark or suggest that Mimic Multiplayer endorses or sponsors your project.
 
-The result should feel warm and approachable without making the reference pages harder to scan.
+For questions about the artwork, [open an issue](https://github.com/Shilo/mimic/issues/new).
+
+---
+
+## Maintaining the brand artwork
+
+Mimo has two shapes with the same face, rounded body, mint fill and dark outline:
+
+- **Network Mimo** looks like a soft connection graph and hints at peers and replication. It is the primary icon. Files without `_m` use it.
+- **M-shaped Mimo** becomes the first letter of Mimic. Files with `_m` use it, so their lettering reads `IMIC`.
+
+The masters live in `brand/icon/` and `brand/logo/`. Each SVG has a matching PNG in the same folder for tools that don't read SVG reliably. The documentation build copies both folders to the website.
+
+Icon SVGs use a `512x512` viewBox with only Mimic Mint and Midnight Ink. The body outline is `12` units wide and the smile is `24`. The inverted icon keeps the same shape with a Midnight Ink body and a Mimic Mint border and face.
+
+Logo SVGs use outlined Fredoka lettering, so no fonts need to be installed. The Midnight Ink stroke sits behind the mint letters with `paint-order: stroke fill` and renders at about `4px` when the logo is `700px` wide. The `MULTIPLAYER` line matches the width of the line above and stays flat Mimic Slate.
+
+The website uses **Fredoka** for major headings and **Nunito Sans** for everything else. Keep normal text at a contrast of at least `4.5:1`, and large text, icons and controls at `3:1`. Mint is an accent, not a color for small text on white.
+
+The social preview's master is `brand/social/og.svg`, with its lettering converted to paths. After editing it, export the PNG from the repository root.
+
+```sh
+npx @resvg/resvg-js-cli brand/social/og.svg brand/social/og.png
+```
+
+After deploying, upload that exact PNG under **Settings → General → Social preview** on GitHub. Every documentation page already references the hosted image.
