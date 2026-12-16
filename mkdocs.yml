@@ -1,5 +1,5 @@
 site_name: Mimic Multiplayer
-site_description: Clone-and-play multiplayer helpers for Godot 4.
+site_description: Clone-and-play multiplayer for Godot. A lightweight Godot 4 addon that makes your scenes network-aware with a drop-in MimicSync node and high-level nodes for connection and gameplay.
 site_url: !ENV [MIMIC_DOCS_SITE_URL, "https://shilo.github.io/mimic/"]
 site_dir: build/site
 repo_url: !ENV [MIMIC_DOCS_REPO_URL, "https://github.com/Shilo/mimic"]
@@ -108,5 +108,5 @@ nav:
       - MimicSync: api/mimic_sync.md
       - MimicProjectSettings: api/mimic_project_settings.md
   - About:
-      - Brand: about/brand.md
+      - Brand: brand.md
       - Documentation Site: about/documentation_site.md

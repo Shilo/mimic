@@ -8,10 +8,10 @@ All logos have transparent backgrounds and work on light and dark pages. Choose 
 
 | Preview | Best for | Download |
 | --- | --- | --- |
-| <img src="../../brand/logo/mimic_m_multiplayer.svg" alt="Mimic Multiplayer full logo" width="200"> | README headers, project pages and cards | [SVG](https://shilo.github.io/mimic/brand/logo/mimic_m_multiplayer.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_m_multiplayer.png) |
-| <img src="../../brand/logo/mimic_multiplayer.svg" alt="Mimic Multiplayer logo with the network-shaped mascot" width="200"> | Wide banners | [SVG](https://shilo.github.io/mimic/brand/logo/mimic_multiplayer.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_multiplayer.png) |
-| <img src="../../brand/logo/mimic_m.svg" alt="Mimic short logo" width="180"> | Navigation bars, footers and lists of tools | [SVG](https://shilo.github.io/mimic/brand/logo/mimic_m.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_m.png)<br>Flat lettering [SVG](https://shilo.github.io/mimic/brand/logo/mimic_m_flat.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_m_flat.png) |
-| <img src="../../brand/logo/mimic.svg" alt="Mimic short logo with the network-shaped mascot" width="180"> | The short name beside the network-shaped mascot | [SVG](https://shilo.github.io/mimic/brand/logo/mimic.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic.png)<br>Flat lettering [SVG](https://shilo.github.io/mimic/brand/logo/mimic_flat.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_flat.png) |
+| <img src="../brand/logo/mimic_m_multiplayer.svg" alt="Mimic Multiplayer full logo" width="200"> | README headers, project pages and cards | [SVG](https://shilo.github.io/mimic/brand/logo/mimic_m_multiplayer.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_m_multiplayer.png) |
+| <img src="../brand/logo/mimic_multiplayer.svg" alt="Mimic Multiplayer logo with the network-shaped mascot" width="200"> | Wide banners | [SVG](https://shilo.github.io/mimic/brand/logo/mimic_multiplayer.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_multiplayer.png) |
+| <img src="../brand/logo/mimic_m.svg" alt="Mimic short logo" width="180"> | Navigation bars, footers and lists of tools | [SVG](https://shilo.github.io/mimic/brand/logo/mimic_m.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_m.png)<br>Flat lettering [SVG](https://shilo.github.io/mimic/brand/logo/mimic_m_flat.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_m_flat.png) |
+| <img src="../brand/logo/mimic.svg" alt="Mimic short logo with the network-shaped mascot" width="180"> | The short name beside the network-shaped mascot | [SVG](https://shilo.github.io/mimic/brand/logo/mimic.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic.png)<br>Flat lettering [SVG](https://shilo.github.io/mimic/brand/logo/mimic_flat.svg) · [PNG](https://shilo.github.io/mimic/brand/logo/mimic_flat.png) |
 
 ## Icons
 
@@ -19,15 +19,15 @@ The icons show **Mimo**, the shapeshifting mascot. They have transparent backgro
 
 | Preview | Best for | Download |
 | --- | --- | --- |
-| <img src="../../brand/icon/mimic.svg" alt="Mimic network-shaped icon" width="72"> | Avatars, launchers and square links | [SVG](https://shilo.github.io/mimic/brand/icon/mimic.svg) · [PNG 700 px](https://shilo.github.io/mimic/brand/icon/mimic.png) |
-| <img src="../../brand/icon/mimic_invert.svg" alt="Mimic inverted icon" width="72"> | Mimic Mint backgrounds | [SVG](https://shilo.github.io/mimic/brand/icon/mimic_invert.svg) · [PNG 700 px](https://shilo.github.io/mimic/brand/icon/mimic_invert.png) |
-| <img src="../../brand/icon/mimic_m.svg" alt="Mimic M-shaped icon" width="72"> | Places where the icon stands in for the letter M | [SVG](https://shilo.github.io/mimic/brand/icon/mimic_m.svg) · [PNG 700 px](https://shilo.github.io/mimic/brand/icon/mimic_m.png) |
+| <img src="../brand/icon/mimic.svg" alt="Mimic network-shaped icon" width="72"> | Avatars, launchers and square links | [SVG](https://shilo.github.io/mimic/brand/icon/mimic.svg) · [PNG 700 px](https://shilo.github.io/mimic/brand/icon/mimic.png) |
+| <img src="../brand/icon/mimic_invert.svg" alt="Mimic inverted icon" width="72"> | Mimic Mint backgrounds | [SVG](https://shilo.github.io/mimic/brand/icon/mimic_invert.svg) · [PNG 700 px](https://shilo.github.io/mimic/brand/icon/mimic_invert.png) |
+| <img src="../brand/icon/mimic_m.svg" alt="Mimic M-shaped icon" width="72"> | Places where the icon stands in for the letter M | [SVG](https://shilo.github.io/mimic/brand/icon/mimic_m.svg) · [PNG 700 px](https://shilo.github.io/mimic/brand/icon/mimic_m.png) |
 
 ## Social preview
 
 The website and the GitHub repository share this 1280 × 640 image. [Download PNG](https://shilo.github.io/mimic/brand/social/og.png).
 
-<img src="../../brand/social/og.png" alt="The Mimic Multiplayer logo above the line Clone-and-play multiplayer for Godot" width="640">
+<img src="../brand/social/og.png" alt="The Mimic Multiplayer logo above the line Clone-and-play multiplayer for Godot" width="640">
 
 ## Colors
 

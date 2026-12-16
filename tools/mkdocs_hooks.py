@@ -60,15 +60,14 @@ def on_post_build(config, **kwargs):
 	root = Path(config.config_file_path).resolve().parent
 	site_dir = Path(config["site_dir"]).resolve()
 	_copy_brand_assets(root, site_dir)
+	_redirect_old_brand_page(site_dir)
 
 
 def _copy_brand_assets(root: Path, site_dir: Path) -> None:
 	source_dir = root / "brand"
 	target_dir = site_dir / "brand"
 
-	if target_dir.exists():
-		shutil.rmtree(target_dir)
-
+	# The brand page is built into this folder too, so add the assets without clearing it.
 	for source_path in source_dir.rglob("*"):
 		if not source_path.is_file() or source_path.suffix.lower() not in {".svg", ".png"}:
 			continue
@@ -76,6 +75,16 @@ def _copy_brand_assets(root: Path, site_dir: Path) -> None:
 		target_path = target_dir / relative_path
 		target_path.parent.mkdir(parents=True, exist_ok=True)
 		shutil.copy2(source_path, target_path)
+
+
+def _redirect_old_brand_page(site_dir: Path) -> None:
+	old_page = site_dir / "about" / "brand" / "index.html"
+	old_page.parent.mkdir(parents=True, exist_ok=True)
+	old_page.write_text(
+		'<!doctype html><meta charset="utf-8"><title>Moved</title>'
+		'<meta http-equiv="refresh" content="0; url=../../brand/"><a href="../../brand/">Brand assets</a>\n',
+		encoding="utf-8",
+	)
 
 
 def _get_godot_command(root: Path) -> list[str]:

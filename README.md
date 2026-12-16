@@ -1,13 +1,15 @@
-# <img src="brand/icon/mimic.png" alt="Mimic icon" width="40"> Mimic Multiplayer
+<h1 align="center">
+  <a href="https://shilo.github.io/mimic/">
+    <picture>
+      <source srcset="brand/logo/mimic_m_multiplayer.svg" type="image/svg+xml">
+      <img src="brand/logo/mimic_m_multiplayer.png" width="400" alt="Mimic Multiplayer">
+    </picture>
+  </a>
+</h1>
 
-<picture>
-  <source srcset="brand/logo/mimic_m_multiplayer.svg" type="image/svg+xml">
-  <img src="brand/logo/mimic_m_multiplayer.png" alt="Mimic Multiplayer" width="700">
-</picture>
+**Clone-and-play multiplayer for Godot.** A lightweight Godot 4 addon that makes your scenes network-aware with a drop-in MimicSync node and high-level nodes for connection and gameplay.
 
-**Clone-and-play multiplayer for Godot.** Drop in a MimicSync node and make your scenes network-aware, with high-level nodes for connection and gameplay.
-
-[Documentation](https://shilo.github.io/mimic/) · [Play showcase](https://shilo.github.io/mimic/play/) · [Brand assets](docs/about/brand.md)
+**[Documentation](https://shilo.github.io/mimic/)** · [Play showcase](https://shilo.github.io/mimic/play/) · [Brand assets](docs/brand.md)
 
 Mimic Multiplayer is currently a small connection and configuration addon for Godot 4. It manages a `Mimic` autoload, exposes typed Project Settings, starts ENet and WebSocket peers, reserves `MimicConnector` for connection UI, and provides `MimicSync` for scene-level authoring.
 
